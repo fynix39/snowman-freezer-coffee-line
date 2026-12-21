@@ -1,0 +1,8 @@
+{
+  "name": "snowman-freezer-coffee-line",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "He Brought His Own Freezer to the Coffee Line — a snowman queues for hot coffee from inside his own wheeled chest freezer.",
+  "license": "MIT"
+}
